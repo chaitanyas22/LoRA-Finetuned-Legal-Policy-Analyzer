@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+data/
+!data/README.md
+
+# Logs and checkpoints
+logs/
+checkpoints/
+
+# System files
+.DS_Store
+

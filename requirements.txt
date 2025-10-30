@@ -1,0 +1,15 @@
+transformers
+accelerate
+peft
+datasets
+sentence-transformers
+langchain
+faiss-cpu
+fastapi
+uvicorn
+streamlit
+pypdf2
+tika
+scikit-learn
+rouge-score
+nltk
